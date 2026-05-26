@@ -1,0 +1,17 @@
+node_modules/
+.env
+projects/
+server/tmp/
+server/memory/
+client/.dart_tool/
+client/build/
+client/.flutter-plugins*
+client/android/
+client/ios/
+client/windows/
+client/linux/
+client/macos/
+client/web/
+*.lock
+*.log
+.DS_Store
